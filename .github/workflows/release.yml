@@ -99,7 +99,7 @@ jobs:
           cp build-gui/tugz.exe dist/tugz.exe
 
       - name: Sign tugz.exe
-        uses: skeeto/aas-sign@0008af00d4dd2ff2e482ba5ede70831d78f9da59  # v1.1.0
+        uses: skeeto/aas-sign@787f9e9b861e6e86e3667b33ea6bc1c021b151d9  # v1.2.1
         with:
           version:   v1.1.0
           endpoint:  ${{ secrets.TRUSTED_SIGNING_ENDPOINT }}
